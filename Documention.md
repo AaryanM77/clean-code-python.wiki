@@ -1,4 +1,4 @@
-## This Wiki contains the documentation of this project
+This Wiki contains the documentation of this project
 
 
 ## API Documentation of this application
